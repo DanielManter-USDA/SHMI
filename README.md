@@ -290,7 +290,7 @@ This software is a work of the United States Government and is not subject to co
 ### 📌 **Citation**
 If you use SHMI in a publication, please cite:
 
-Moore JM, Manter DK. Soil health tracks management systems, not the sum of individual practices. (in review)
+Moore JM, Manter DK. (2026). Scoring management as a system predicts soil health, an emergent property of agricultural soils. Preprint (Version 1), Research Square. https://doi.org/10.21203/rs.3.rs-11847469/v1
 
 Manter DK, Moore JM. (2026). *SHMI: Soil Health Management Index R package*, version 2.0.0. Zenodo. https://doi.org/10.5281/zenodo.23682170
 

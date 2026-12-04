@@ -32,10 +32,9 @@ published versions of the index.
 
 #### Removed
 
-- [`compute_orginput()`](https://danielmanter-usda.github.io/SHMI/reference/compute_orginput.html),
-  the Organic Inputs score of the development builds. Organic inputs now
-  enter as the grazing credit in Diversity and the amendment bonus in
-  SHMI;
+- `compute_orginput()`, the Organic Inputs score of the development
+  builds. Organic inputs now enter as the grazing credit in Diversity
+  and the amendment bonus in SHMI;
   [`compute_orginput_components()`](https://danielmanter-usda.github.io/SHMI/reference/compute_orginput_components.md)
   gives the shares of years with amendments and with animals.
 - The `expert_mode` and `settings_used` elements of the

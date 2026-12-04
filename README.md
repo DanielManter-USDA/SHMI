@@ -7,7 +7,7 @@
 
 SHMI converts multi-year crop, disturbance, and amendment records into standardized soil-health management scores.
 
-> **Scope.** SHMI 2.0.0 is calibrated on **US cropping systems**: 354 plots at 74 sites of the North American Project to Evaluate Soil Health Measurements (NAPESHM), mostly annual cropping systems plus perennial systems and unmanaged reference soils. It is most reliable for comparing practices at the same site. An independent test at Mexican sites showed it does not transfer directly to other regions without recalibration.
+> **Scope.** SHMI 2.0.0 is calibrated on **US cropping systems**: 354 plots at 74 sites of the North American Project to Evaluate Soil Health Measurements (NAPESHM), mostly annual cropping systems plus perennial systems and unmanaged reference soils. It is most reliable for comparing practices at the same site. 
 
 > **Version 2.0.0 is the first public release.** Version numbers follow the published index: SHMI v1 is the index of Deel et al. (2024); 2.0.0 is the calibrated SHMI described in Moore and Manter (in review). See [NEWS](https://github.com/DanielManter-USDA/SHMI/blob/master/NEWS.md).
 

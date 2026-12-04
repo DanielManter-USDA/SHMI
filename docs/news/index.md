@@ -3,7 +3,8 @@
 ## SHMI 2.0.0
 
 First public release: the calibrated Soil Health Management Index
-described in Moore and Manter (in review).
+described in Moore and Manter (2026, preprint,
+<https://doi.org/10.21203/rs.3.rs-11847469/v1>).
 
 **Version numbers follow the published index.** SHMI v1 is the index of
 Deel et al. (2024): its parts were scored in classes and summed with

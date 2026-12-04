@@ -30,9 +30,9 @@ The weights were calibrated against measured soil health on 354 US plots
 at 74 sites of the North American Project to Evaluate Soil Health
 Measurements (NAPESHM); see \code{\link[=shmi_weights]{shmi_weights()}} and \code{\link[=shmi_parameters]{shmi_parameters()}}.
 The calibration and its tests against soil health and corn yield are
-described in Moore and Manter (in review). Version numbers follow the
-published index: SHMI v1 is the index of Deel et al. (2024), and package
-version 2.0.0 is the calibrated SHMI.
+described in Moore and Manter (2026, preprint, https://doi.org/10.21203/rs.3.rs-11847469/v1).
+Version numbers follow the published index: SHMI v1 is the index of
+Deel et al. (2024), and package version 2.0.0 is the calibrated SHMI.
 }
 \section{Workflow}{
 

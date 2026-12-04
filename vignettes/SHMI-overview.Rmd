@@ -290,8 +290,9 @@ being evaluated, so that gaps in the records are not mistaken for practices.
 
 ## 7. What a record needs
 
-SHMI was tested with records stripped of detail, to see how much a usable
-record must contain (Moore & Manter, in review):
+During SHMI's development, records were tested with detail removed, to see
+how much a usable record must contain. These tests are not part of the
+published calibration, so treat the table as guidance:
 
 | Detail | Minimum that kept SHMI's skill |
 |---|---|
@@ -433,17 +434,17 @@ calibrated against soil health; the two are equal without amendments. The
 amendment bonus is largest for a low SHMI_base: amendments every year add 36
 points at SHMI_base 40 but 12 at SHMI_base 80. Looking at the sub-indices
 alongside the scores shows which practices drive them. SHMI is most informative for
-comparing practices at the same site: each 10 SHMI points went with about
-4 points of measured soil health (0-100), and a single score predicted for a
-new site is typically within about 13 soil-health points.
+comparing practices at the same site: within sites held out of the fitting, it
+explained 35% of the differences in measured soil health between systems,
+against at most 25% for any single-practice proxy (Moore & Manter 2026, preprint: https://doi.org/10.21203/rs.3.rs-11847469/v1).
 
-**Corn yield.** In ten long-term US experiments that SHMI was never fitted
-to, each 10 SHMI points raised corn yield by about 220 kg/ha on average at
-150 kg N/ha (about 3%, as much as roughly 18 kg/ha more fertilizer N), more
-at low N rates and in older systems. The return depended on which practices
-raised the score: largest through rotation, legumes or manure, little or
-none through tillage alone. Treat yield values as averages across
-experiments, not predictions for a single field (Moore & Manter, in review).
+**Crop yield.** In ten long-term US experiments that SHMI was never fitted
+to, each 10-point increase in SHMI was associated with 4.5% greater corn and
+3.4% greater soybean yield, with the corn gain equivalent to about 17 kg/ha of
+fertilizer nitrogen. The gain grew over decades of management and held in poor
+years, and it was weakest where the score rose mainly through reduced tillage.
+Treat yield values as averages across experiments, not predictions for a
+single field (Moore & Manter 2026, preprint: https://doi.org/10.21203/rs.3.rs-11847469/v1).
 
 **What SHMI does not see.** Weather, fertilizer rate, irrigation, and pest
 and weed management. Report them alongside the score.

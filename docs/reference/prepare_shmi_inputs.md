@@ -208,22 +208,22 @@ little or no N.
 ``` r
 inputs <- prepare_shmi_inputs(get_shmi_example(), verbose = FALSE)
 #> ℹ Validating inputs...
-#> ✔ Validating inputs... [360ms]
+#> ✔ Validating inputs... [383ms]
 #> 
 #> ℹ Reading Excel file...
-#> ✔ Reading Excel file... [352ms]
+#> ✔ Reading Excel file... [340ms]
 #> 
 #> ℹ Calculating rotation lengths...
-#> ✔ Calculating rotation lengths... [35ms]
+#> ✔ Calculating rotation lengths... [32ms]
 #> 
 #> ℹ Calculating crop start/end dates...
-#> ✔ Calculating crop start/end dates... [237ms]
+#> ✔ Calculating crop start/end dates... [322ms]
 #> 
 #> ℹ Applying overrides...
-#> ✔ Applying overrides... [16ms]
+#> ✔ Applying overrides... [15ms]
 #> 
 #> ℹ Re-calculating rotation lengths...
-#> ✔ Re-calculating rotation lengths... [75ms]
+#> ✔ Re-calculating rotation lengths... [79ms]
 #> 
 
 # What was assumed, and what should be reviewed?
@@ -239,19 +239,19 @@ inputs_2022_23 <- prepare_shmi_inputs(get_shmi_example(), verbose = FALSE,
                                       start_date_override = "2022-01-01",
                                       end_date_override   = "2023-12-31")
 #> ℹ Validating inputs...
-#> ✔ Validating inputs... [400ms]
+#> ✔ Validating inputs... [329ms]
 #> 
 #> ℹ Reading Excel file...
-#> ✔ Reading Excel file... [355ms]
+#> ✔ Reading Excel file... [339ms]
 #> 
 #> ℹ Calculating rotation lengths...
-#> ✔ Calculating rotation lengths... [28ms]
+#> ✔ Calculating rotation lengths... [31ms]
 #> 
 #> ℹ Calculating crop start/end dates...
-#> ✔ Calculating crop start/end dates... [205ms]
+#> ✔ Calculating crop start/end dates... [197ms]
 #> 
 #> ℹ Applying overrides...
-#> ✔ Applying overrides... [25ms]
+#> ✔ Applying overrides... [23ms]
 #> 
 #> ℹ Re-calculating rotation lengths...
 #> ✔ Re-calculating rotation lengths... [68ms]

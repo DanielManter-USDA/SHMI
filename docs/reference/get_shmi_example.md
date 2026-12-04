@@ -38,22 +38,22 @@ Other SHMI helper functions:
 ``` r
 inputs <- prepare_shmi_inputs(get_shmi_example(), verbose = FALSE)
 #> ℹ Validating inputs...
-#> ✔ Validating inputs... [592ms]
+#> ✔ Validating inputs... [610ms]
 #> 
 #> ℹ Reading Excel file...
-#> ✔ Reading Excel file... [339ms]
+#> ✔ Reading Excel file... [368ms]
 #> 
 #> ℹ Calculating rotation lengths...
-#> ✔ Calculating rotation lengths... [38ms]
+#> ✔ Calculating rotation lengths... [44ms]
 #> 
 #> ℹ Calculating crop start/end dates...
-#> ✔ Calculating crop start/end dates... [211ms]
+#> ✔ Calculating crop start/end dates... [208ms]
 #> 
 #> ℹ Applying overrides...
 #> ✔ Applying overrides... [14ms]
 #> 
 #> ℹ Re-calculating rotation lengths...
-#> ✔ Re-calculating rotation lengths... [69ms]
+#> ✔ Re-calculating rotation lengths... [66ms]
 #> 
 
 # Monthly climate normals for each unit; get_shmi_climate() downloads these
@@ -67,7 +67,7 @@ result <- build_shmi(inputs, climate)
 #> ✔ Validating inputs... [9ms]
 #> 
 #> ℹ Computing sub-indices...
-#> ✔ Computing sub-indices... [235ms]
+#> ✔ Computing sub-indices... [236ms]
 #> 
 #> ℹ Combining...
 #> ✔ Combining... [22ms]

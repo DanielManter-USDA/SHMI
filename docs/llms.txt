@@ -7,13 +7,12 @@ standardized soil-health management scores.
 > plots at 74 sites of the North American Project to Evaluate Soil
 > Health Measurements (NAPESHM), mostly annual cropping systems plus
 > perennial systems and unmanaged reference soils. It is most reliable
-> for comparing practices at the same site. An independent test at
-> Mexican sites showed it does not transfer directly to other regions
-> without recalibration.
+> for comparing practices at the same site.
 
 > **Version 2.0.0 is the first public release.** Version numbers follow
 > the published index: SHMI v1 is the index of Deel et al. (2024); 2.0.0
-> is the calibrated SHMI described in Moore and Manter (in review). See
+> is the calibrated SHMI described in Moore and Manter (2026, preprint:
+> <https://doi.org/10.21203/rs.3.rs-11847469/v1>). See
 > [NEWS](https://github.com/DanielManter-USDA/SHMI/blob/master/NEWS.md).
 
 ------------------------------------------------------------------------
@@ -342,10 +341,14 @@ of the fitting, SHMI explained about a quarter of the differences in
 soil health (R² = 0.26) and ranked practices in the right direction (a
 positive within-site rank correlation with measured soil health) at 81%
 of sites (47 of the 58 with at least three systems); SHMI_base alone
-explained 0.23, and each part alone ranked practices in the right
-direction at only 50-64% of sites. In ten long-term experiments it was
-never fitted to, each 10 SHMI points raised corn yield by about 220
-kg/ha on average at 150 kg N/ha (Moore and Manter, in review).
+explained 0.23, and and ranked practices in the right direction (a
+positive within-site rank correlation with measured soil health) at 81%
+of sites (47 of the 58 with at least three systems); SHMI_base alone
+explained 0.23. In ten long-term experiments it was never fitted to,
+each 10-point increase in SHMI was associated with 4.5% greater corn and
+3.4% greater soybean yield, with the corn gain equivalent to about 17
+kg/ha of fertilizer nitrogen (Moore and Manter, 2026, preprint:
+<https://doi.org/10.21203/rs.3.rs-11847469/v1>).
 [`shmi_parameters()`](https://danielmanter-usda.github.io/SHMI/reference/shmi_parameters.md)
 returns every constant.
 
@@ -453,8 +456,10 @@ domain dedication.
 
 If you use SHMI in a publication, please cite:
 
-Moore JM, Manter DK. Soil health tracks management systems, not the sum
-of individual practices. (in review)
+Moore JM, Manter DK. (2026). Scoring management as a system predicts
+soil health, an emergent property of agricultural soils. Preprint
+(Version 1), Research Square.
+<https://doi.org/10.21203/rs.3.rs-11847469/v1>
 
 Manter DK, Moore JM. (2026). *SHMI: Soil Health Management Index R
 package*, version 2.0.0. Zenodo.
